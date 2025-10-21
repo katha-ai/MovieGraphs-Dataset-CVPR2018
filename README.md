@@ -23,6 +23,7 @@ Dataset release for our paper published at CVPR 2018.
 - yyyy: start shot for scene xxx starting from 1
 - zzzz: end shot for scene xxx
 - [moviegraphs_startend_frames](https://iiitaphyd-my.sharepoint.com/:u:/g/personal/makarand_tapaswi_iiit_ac_in/ER94dZuIwblItB7EFQliPtwBFjhFRFskf_Pf4BRiwWoMAg?e=HcCyc1): first and last frame of every movie scene clip (tarball, please expand)
+- [shot boundaries (videvents) and scene GT boundaries](https://iiitaphyd-my.sharepoint.com/:u:/g/personal/makarand_tapaswi_iiit_ac_in/EWeYiN1CoTRFg0QeXDs0dc0B-zNcCw_lsOwiMoWb2Rd0Tg?e=dCXfEN)
 
 
 ### [June 2025] Updated release
@@ -37,6 +38,8 @@ Dataset release for our paper published at CVPR 2018.
 ### Videos
 ⚠️🎞️ Full videos are not shared and should be procured using the DVDs listed in `dvds.txt`. If you intend to use the dataset for non-commercial and academic research purposes, a 1 fps version can be downloaded [here](https://iiitaphyd-my.sharepoint.com/:u:/g/personal/makarand_tapaswi_iiit_ac_in/EXLfOOllPXBArTmY_K9c4XABJ0CmOOBy88IA9W34L7aa4A?e=mRDZcC).
 
+Subtitles can be downloaded [here](https://iiitaphyd-my.sharepoint.com/:u:/g/personal/makarand_tapaswi_iiit_ac_in/EY5UCcXRgAdJteMhG-vucwwB6vfsatQ-LobaUfEf1OK5Mw?e=b0iJf7).
+
 
 ### [Deprecated] Original release (shared over emails)
 Worked with py2.7 and networkx1.10
@@ -48,5 +51,5 @@ Worked with py2.7 and networkx1.10
 
 
 ### Acknowledgement
-Thanks to [Lakshmipathi Balaji](https://www.linkedin.com/in/lakshmipathi-balaji-a46183218/) for the new release!
+Thanks to [Lakshmipathi Balaji](https://www.linkedin.com/in/lakshmipathi-balaji-a46183218/) for helping with the new release!
 
